@@ -1,0 +1,1 @@
+import{L as s}from"./LocationSettingService-MQvNLXkG.js";import{r,X as a,b3 as i}from"./index-lWaL_pAL.js";const d=o=>{const t=r(!1),e=new s(o,void 0,n=>{t.value=n.setting===!0});return a(()=>{e.start()}),i(()=>{e.stop()}),t};export{d as u};
